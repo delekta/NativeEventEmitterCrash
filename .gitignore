@@ -51,6 +51,10 @@ ios/build/
 repro-logs/
 *.log
 
+# Vite
+dist/
+node_modules/.vite/
+
 # Env
 .env
 .env.*
